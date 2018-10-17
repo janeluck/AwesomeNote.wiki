@@ -4,7 +4,7 @@ css定位体系总结
 常规流(Normal Flow),元素不设置position,float,display的值且元素所有的祖先元素不设置这三值的时候,元素处于常规流.
 (若有祖先元素设置了这三个值中的某一个,那就形成了另外的一个常规流).
 
-一、position
+### position
 ---------------
 
 1. 默认值为static.
@@ -14,14 +14,14 @@ css定位体系总结
    元素进行定位.
 4. 设置为fixed时,元素脱离常规流,可以使用top,left,right,bottom相对于屏幕窗口定位.
 
-二、float
+### float
 -------------------
 
 1. 首先要看元素是否设置了position值,如果元素的position值为absolute或者fixed,float计算后则为"none".
 2. 如果元素的position值为relative,float的值不为none,那么元素可以根据漂浮后的位置使用left,right,top,bottom进行定位.
 3. float值有效时,就使元素脱离的常规流,且对display的值有影响.
 
-三、display
+### display
 ------------------
 
 1. 上述position,float的情况都是基于display不为none时.
