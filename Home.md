@@ -1,8 +1,8 @@
 Welcome to the AwesomeNote wiki!
 
 
-+ [ ] JavaScript
-+ [ ] CSS
++ JavaScript
++ CSS
     - [CSS思维](https://github.com/janeluck/AwesomeNote/wiki/Thinking-In-Css)
     - [Height百分比计算规则](https://github.com/janeluck/AwesomeNote/wiki/Height-By-Percentage)
     - [定位体系](https://github.com/janeluck/AwesomeNote/wiki/Display-Float-Position)
@@ -10,11 +10,11 @@ Welcome to the AwesomeNote wiki!
     - [x] [常用布局]()
     - [x] [font]()
     - [x] [svg]()
-+ [ ] Browser
-+ [ ] Http
-+ [ ] React
-+ [ ] Immutable
-+ [ ] Lodash
-+ [ ] 数据结构与算法
-+ [ ] 离散数学
++ Browser
++ Http
++ React
++ Immutable
++ Lodash
++ 数据结构与算法
++ 离散数学
 
