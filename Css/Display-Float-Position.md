@@ -1,8 +1,8 @@
 # CSS定位体系总结
 
 
-常规流(Normal Flow),元素不设置position,float,display的值且元素所有的祖先元素不设置这三值的时候,元素处于常规流.
-(若有祖先元素设置了这三个值中的某一个,那就形成了另外的一个常规流).
+> 常规流(Normal Flow),元素不设置position,float,display的值且元素所有的祖先元素不设置这三值的时候,元素处于常规流.
+> (若有祖先元素设置了这三个值中的某一个,那就形成了另外的一个常规流).
 
 ### position
 
@@ -26,7 +26,8 @@
 
 
 
-Tips: 
+
+Tips
 > 可展现元素优先判断position再依据float的属性计算得到display值
 > 浮动和绝对定位(absolute, fixed)的元素形成包裹性块元素
 
