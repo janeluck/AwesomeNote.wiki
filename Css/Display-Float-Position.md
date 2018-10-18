@@ -27,11 +27,11 @@
 
 
 
-Tips
+#### Tips
 > 可展现元素优先判断position再依据float的属性计算得到display值
 > 浮动和绝对定位(absolute, fixed)的元素形成包裹性块元素
 
 
 
 #### 参考链接
-- [w3](http://w3help.org/zh-cn/kb/009/)
+> - [w3](http://w3help.org/zh-cn/kb/009/)
