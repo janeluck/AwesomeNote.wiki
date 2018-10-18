@@ -1,4 +1,4 @@
-#Css定位体系总结
+# CSS定位体系总结
 
 
 常规流(Normal Flow),元素不设置position,float,display的值且元素所有的祖先元素不设置这三值的时候,元素处于常规流.
