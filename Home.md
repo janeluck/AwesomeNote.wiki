@@ -16,7 +16,7 @@ Welcome to the AwesomeNote wiki!
 + Immutable
 + Lodash
 + Node
-    - [Node多版本的管理](https://github.com/janeluck/AwesomeNote/wiki/Node-Version-Management.md)
+    - [Node多版本管理](https://github.com/janeluck/AwesomeNote/wiki/Node-Version-Management.md)
 + 数据结构与算法
 + 离散数学
 
