@@ -14,7 +14,7 @@
 
 
 
-#### 参考lia
+#### 参考
 
 - [JavaScript忍者秘籍](https://book.douban.com/subject/30143702/)
 - [你不知道的JavaScript(中卷)](https://book.douban.com/subject/26854244/)
