@@ -2,7 +2,7 @@
 
 > 造轮子是为了更好的使用轮子
 
-`APromise`遵循[Promises/A+](https://promisesaplus.com/)规范，拥有`ES6.Promise`的主要api，异步机制使用了`setTimeout`模拟。
+`APromise`遵循[Promises/A+](https://promisesaplus.com/)规范，拥有`ES6.Promise`的主要api，使用了`setTimeout`模拟异步机制。
 实现过程可以看到 **链式调用**，**reject向下传播**，及各个api **方法**的意义。
 
 ### 代码实现

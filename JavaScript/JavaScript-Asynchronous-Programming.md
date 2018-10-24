@@ -1,13 +1,23 @@
 # JavaScript异步编程
 
+> 异步是处理现在与将来之间的联系
+
 ### 常用方式
 
-+ callback
-+ promise
-+ generator
+#### Callback
+
+
+#### Promise
+
+
+
+
+#### Generator
   - thunk
   - co
-+ async
+
+
+### async/await
   
 
 
@@ -17,8 +27,7 @@
 
 
 
-#### 参考
-
+#### 参考链接
 
 - [facebook-regenerator](https://github.com/facebook/regenerator)
 - [JavaScript忍者秘籍](https://book.douban.com/subject/30143702/)
