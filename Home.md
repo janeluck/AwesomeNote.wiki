@@ -5,6 +5,7 @@ Welcome to the AwesomeNote wiki!
     - [通过requestAnimationFrame改善动画效果](https://github.com/janeluck/AwesomeNote/wiki/Improving-Experience-By-RequestAnimationFrame)
     - [JavaScript异步编程](https://github.com/janeluck/AwesomeNote/wiki/JavaScript-Asynchronous-Programming)
     - [从零实现Promise](https://github.com/janeluck/AwesomeNote/wiki/Building-Promise-From-Scratch)
+    - [JavaScript](https://github.com/janeluck/AwesomeNote/wiki/Building-Promise-From-Scratch)
    
 + CSS
     - [CSS思维](https://github.com/janeluck/AwesomeNote/wiki/Thinking-In-Css)
@@ -18,6 +19,7 @@ Welcome to the AwesomeNote wiki!
 + Browser
 + Http
 + React
+    - [React事件系统](https://github.com/janeluck/AwesomeNote/wiki/React-Event-System)
 + Immutable
 + Lodash
 + Node
