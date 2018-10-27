@@ -209,3 +209,4 @@ function transferToTwo(str, origin) {
 
 - [Number conversion](https://coderstoolbox.net/number/)
 - [Conversion from one number system to another](http://www.me.umn.edu/courses/me4231/references/numbers.html)
+- [二、八、十、十六进制转换（图解篇）](https://www.cnblogs.com/gaizai/p/4233780.html#_labelConvert34)
