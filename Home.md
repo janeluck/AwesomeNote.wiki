@@ -28,6 +28,8 @@ Welcome to the AwesomeNote wiki!
     - [Electron的通信封装](https://github.com/janeluck/AwesomeNote/wiki/Communication-In-Electron)
 + Git
 + Unix
++ 计科基础
+  - [进制转换](https://github.com/janeluck/AwesomeNote/wiki/Number-System-Conversion)
 + 数据结构与算法
 + 离散数学
 
