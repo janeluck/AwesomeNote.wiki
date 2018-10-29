@@ -32,5 +32,6 @@ Welcome to the AwesomeNote wiki!
 + 计科基础
   - [进制转换](https://github.com/janeluck/AwesomeNote/wiki/Number-System-Conversion)
 + 数据结构与算法
+  - [分治法求最短编辑距离](https://github.com/janeluck/AwesomeNote/wiki/A-Divide-And-Conquer-Procedure-For-Finding-Minimum-Edit-distance)
 + 离散数学
 
