@@ -35,8 +35,8 @@
 
 polyfill
 
-  - (Stefan Penner大神的es6-promise)[https://github.com/stefanpenner/es6-promise#readme]
-  - (简易版之我的轮子)[https://github.com/janeluck/AwesomeNote/wiki/Building-Promise-From-Scratch]
+  - [Stefan Penner大神的es6-promise](https://github.com/stefanpenner/es6-promise#readme)
+  - [简易版之我的轮子](https://github.com/janeluck/AwesomeNote/wiki/Building-Promise-From-Scratch)
 
 
 
