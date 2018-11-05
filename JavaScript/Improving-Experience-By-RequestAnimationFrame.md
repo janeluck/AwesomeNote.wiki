@@ -10,7 +10,7 @@
 
 ### requestAnimationFrame
 
-> 在浏览器每次尝试渲染前调用
+> 在浏览器尝试渲染前调用
 
 requestAnimationFrame采用系统时间间隔，并且浏览器内部会集中处理，使动画效果有一个统一的刷新机制。
 对于隐藏或者不可见元素, requestAnimationFrame将不会进行重绘或回流，节省资源
